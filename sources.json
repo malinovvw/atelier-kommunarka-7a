@@ -1,0 +1,31 @@
+{
+  "verified": "2026-12-16",
+  "source": "https://yandex.ru/maps/org/atelye/69847429376/",
+  "name": "Ателье",
+  "address": "посёлок Коммунарка, 7А",
+  "phone": "+7 (960) 901-45-04",
+  "hours": "Ежедневно 11:00–19:30",
+  "closed": null,
+  "confirmedFeatures": [
+    "Пошив одежды",
+    "Ремонт одежды"
+  ],
+  "images": [
+    {
+      "file": "photo-1.webp",
+      "sourceIndex": 2,
+      "source": "https://avatars.mds.yandex.net/get-altay/965007/2a0000018f157c07b3ff2e788c3b612f4a6b/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "sourceIndex": 1,
+      "source": "https://avatars.mds.yandex.net/get-altay/12595784/2a0000018f157bd6b883e2623df472d920de/XXL_height"
+    },
+    {
+      "file": "photo-3.webp",
+      "sourceIndex": 3,
+      "source": "https://avatars.mds.yandex.net/get-altay/16451045/2a0000019c789a430f96cf5f34f684b459af/XXL_height"
+    }
+  ],
+  "notes": "No unverified prices or review quotations. Adapted from the latest My Ryadom static prototype; original not modified."
+}
